@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+## 0.4.3
+
+- If the backend says there's no payment due (`mono:no-payment-due`), the app
+  now tells the user that instead of showing a generic error.
+- The old "payment already started" warning is gone. If an older backend still
+  sends `started`, the user can pick a payment method just like with `prepared`.
+- If the browser blocks the payment pop-up, the app lets the user know without
+  starting the payment on the backend.
+
 ## 0.4.2
 
 - Minor app logo adjustments
